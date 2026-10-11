@@ -1,8 +1,6 @@
 ifndef::leveloffset[]
 :toc: left
 :toclevels: 3
-
-include::header.adoc[]
 endif::[]
 
 ifdef::env-github[]
@@ -22,6 +20,11 @@ ifndef::env-github[]
 endif::[]
 
 :stem: latexmath
+
+ifndef::leveloffset[]
+// Load the header after configuring icons so Asciidoctor includes the icon stylesheet in the generated HTML.
+include::header.adoc[]
+endif::[]
 
 == Latex Notation Examples: Arrows
 

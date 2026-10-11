@@ -1,8 +1,6 @@
 ifndef::leveloffset[]
 :toc: right
 :toclevels: 3
-
-include::header.adoc[]
 endif::[]
 
 :bl: pass:p[ +]
@@ -58,6 +56,11 @@ ifeval::["{backend}" == "pdf"]
 endif::[]
 
 :stem: latexmath
+
+ifndef::leveloffset[]
+// Load the header after configuring icons so Asciidoctor includes the icon stylesheet in the generated HTML.
+include::header.adoc[]
+endif::[]
 
 == Mathematical fonts
 
