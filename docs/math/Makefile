@@ -9,6 +9,7 @@ DEST_IMAGES_DIR=$(DEST_SUBDIR)/$(IMAGES_DIR)
 include $(DOC_ROOT)/asciidoc.mk
 
 HTML_LIST=\
+$(DEST_SUBDIR)/stem_latexmath_accents.html \
 $(DEST_SUBDIR)/stem_latexmath_arrows.html \
 $(DEST_SUBDIR)/stem_latexmath_delimiters.html \
 $(DEST_SUBDIR)/stem_latexmath_demo.html \
