@@ -30,6 +30,8 @@ endif::[]
 
 AsciiDoc example of a differential geometry formula using LaTeX notation:
 
+=== Lie bracket of vector fields
+
 Lie bracket of vector fields X and Y applied to a function f:
 
 [source,latex]
@@ -38,11 +40,23 @@ Lie bracket of vector fields X and Y applied to a function f:
 \lbrack X,Y \rbrack(f) := X(Yf) - Y(Xf)
 ----
 
+ifndef::env-github[]
+// Content for AsciiDoc (not GFA)
 [stem,latexmath]
 .Rendered
 ++++
 \lbrack X,Y \rbrack(f) := X(Yf) - Y(Xf)
 ++++
+endif::[]
+ifdef::env-github[]
+// GitHub Flavored AsciiDoc (GFA) specific content
+// Rendered using LaTeX math with GitHub Flavored AsciiDoc (GFA):
+[source,math]
+.Rendered with LaTeX math with GitHub Flavored AsciiDoc (GFA):
+----
+\lbrack X,Y \rbrack(f) := X(Yf) - Y(Xf)
+----
+endif::[]
 
 1-form ω applied to vector fields X1 and X2:
 
