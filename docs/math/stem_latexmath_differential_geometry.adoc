@@ -52,8 +52,75 @@ Lie bracket of vector fields X and Y applied to a function f:
 d\omega(X_1,X_2) = X_1(\omega(X_2)) - X_2(\omega(X_1)) - \omega(\lbrack X_1,X_2 \rbrack)
 ----
 
+ifndef::env-github[]
+// Content for AsciiDoc (not GFA)
 [stem,latexmath]
 .Rendered
 ++++
 d\omega(X_1,X_2) = X_1(\omega(X_2)) - X_2(\omega(X_1)) - \omega(\lbrack X_1,X_2 \rbrack)
 ++++
+endif::[]
+
+ifdef::env-github[]
+// GitHub Flavored AsciiDoc (GFA) specific content
+[source,math]
+.Rendered using LaTeX math with GitHub Flavored AsciiDoc (GFA):
+----
+d\omega(X_1,X_2) = X_1(\omega(X_2)) - X_2(\omega(X_1)) - \omega(\lbrack X_1,X_2 \rbrack)
+----
+endif::[]
+
+=== Rotational of a Vector Field
+
+For a vector field B, the rotational (curl) is defined as:
+
+[source,latex]
+.Latex code
+----
+\begin{aligned}
+\mathrm{rot} \, \mathbf{B} = 
+\nabla \times \mathbf{B}
+&:= \left(
+    \frac{\partial B_3}{\partial x^2} - \frac{\partial B_2}{\partial x^3},
+    \frac{\partial B_1}{\partial x^3} - \frac{\partial B_3}{\partial x^1},
+    \frac{\partial B_2}{\partial x^1} - \frac{\partial B_1}{\partial x^2}
+\right) \\
+&= \epsilon_{ijk}\frac{\partial B_j}{\partial x^i}\epsilon_{k}
+\end{aligned}
+----
+
+ifndef::env-github[]
+// Content for AsciiDoc (not GFA)
+[stem,latexmath]
+.Rendered using LaTeX math:
+++++
+\begin{aligned}
+\mathrm{rot} \, \mathbf{B} = 
+\nabla \times \mathbf{B}
+&:= \left(
+    \frac{\partial B_3}{\partial x^2} - \frac{\partial B_2}{\partial x^3},
+    \frac{\partial B_1}{\partial x^3} - \frac{\partial B_3}{\partial x^1},
+    \frac{\partial B_2}{\partial x^1} - \frac{\partial B_1}{\partial x^2}
+\right) \\
+&= \epsilon_{ijk}\frac{\partial B_j}{\partial x^i}\epsilon_{k}
+\end{aligned}
+++++
+endif::[]
+
+ifdef::env-github[]
+// GitHub Flavored AsciiDoc (GFA) specific content
+[source,math]
+.Rendered using LaTeX math with GitHub Flavored AsciiDoc (GFA):
+----
+\begin{aligned}
+\mathrm{rot} \, \mathbf{B} = 
+\nabla \times \mathbf{B}
+&:= \left(
+    \frac{\partial B_3}{\partial x^2} - \frac{\partial B_2}{\partial x^3},
+    \frac{\partial B_1}{\partial x^3} - \frac{\partial B_3}{\partial x^1},
+    \frac{\partial B_2}{\partial x^1} - \frac{\partial B_1}{\partial x^2}
+\right) \\
+&= \epsilon_{ijk}\frac{\partial B_j}{\partial x^i}\epsilon_{k}
+\end{aligned}
+----
+endif::[]
