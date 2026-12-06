@@ -1,0 +1,141 @@
+ifndef::leveloffset[]
+:toc: left
+:toclevels: 3
+endif::[]
+
+ifdef::env-github[]
+// GitHub Flavored AsciiDoc (GFA) specific content
+// Alternative to `:icons: font` on GitHub.
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+// End of GFA-specific content
+endif::[]
+ifndef::env-github[]
+// Content for AsciiDoc (not GFA)
+:icons: font
+// End of AsciiDoc-specific content
+endif::[]
+
+:stem: latexmath
+
+ifndef::leveloffset[]
+// Load the header after configuring icons so Asciidoctor includes the icon stylesheet in the generated HTML.
+include::header.adoc[]
+endif::[]
+
+== Functions
+
+=== The basics
+
+.The basics
+[cols="1d,1d,1d,1a,1a" {table_options}]
+|===
+h|                  2+h| Type                       2+h| Rendered
+h| Description        h| TeX alt      h| AsciiMath    h| LaTeX                     h| AsciiMath
+
+| absolute value       | `{vbar}x{vbar}` or{bl} `\vert x \vert`
+                                        | `abs(x)`     | latexmath:a[{vbar}x{vbar}] | asciimath:[abs(x)]
+| square root          | `\sqrt{x}`     | `sqrt(x)`    | latexmath:[\sqrt{x}]       | asciimath:[sqrt(x)]
+| {n}​th root           | `\sqrt[n]{x\}` | `root(n)(x)` | latexmath:[\sqrt[n\]{x}]   | asciimath:[root(n)(x)]
+| natural log          | `\ln x`        | `ln x`       | latexmath:[\ln x]          | asciimath:[ln x]
+| logarithms           | `\log x`       | `log x`      | latexmath:[\log x]         | asciimath:[log x]
+| logarithms           | `\log_{2\}x`   | `log_(2)x`   | latexmath:[\log_{2}x]      | asciimath:[log_(2)x]
+| exponential function | `\exp(i\pi)`   | `exp(i pi)`  | latexmath:[\exp(i\pi)]     | asciimath:[exp(i pi)]
+| exponential function | `e^{i\pi}`     | `e^(i pi)`   | latexmath:[e^{i\pi}]       | asciimath:[e^(i pi)]
+|                      | `\sinh x`      | `sinh x`     | latexmath:[\sinh x]        | asciimath:[sinh x]
+|                      | `\cosh x`      | `cosh x`     | latexmath:[\cosh x]        | asciimath:[cosh x]
+|                      | `\tanh x`      | `tanh x`     | latexmath:[\tanh x]        | asciimath:[tanh x]
+|===
+
+=== Number theory
+
+.Number theory
+[cols="2d,2d,1a,1a,1a" separator="¦" {table_options}]
+|===
+h¦                         2+h¦ Type                            2+h¦ Rendered
+h¦ Description               h¦ TeX alt            h¦ asciimath   h¦ LaTeX                        h¦ AsciiMath
+
+¦ {x} is a divisor (or factor) of {y} +
+  {x} divides {y}             ¦ `x \setminus y`     ¦ `x \\ y`     ¦ latexmath:[x \setminus y]     ¦ asciimath:[x \\ y]
+¦ {x} is a divisor of {y}     ¦ `x \mid y`          ¦ `x {vbar} y` ¦ latexmath:[x \mid y]          ¦ latexmath:a[x{vbar}y]
+¦ {x} is not a divisor of {y} ¦ `x \nmid y`        m¦ n/a          ¦ latexmath:[x \nmid y]         ¦
+¦ {x} is coprime to {y}       ¦ `x \perp y`         ¦ `x bot y`    ¦ latexmath:[x \perp y]         ¦ asciimath:[x bot y]
+¦ floor function of {x}       ¦ `\lfloor x \rfloor` ¦ `floor(x)`   ¦ latexmath:[\lfloor x \rfloor] ¦ asciimath:[floor(x)]
+¦ ceiling function of {x}     ¦ `\lceil x \rceil`   ¦ `ceil(x)`    ¦ latexmath:[\lceil x \rceil]   ¦ asciimath:[ceil(x)]
+¦ For {x}{isin}{RR}, the greatest integer less than or equal to {x}.
+                              ¦ `\lbrack x \rbrack` ¦ `[x]`        ¦ latexmath:[\lbrack x \rbrack] ¦ asciimath:[[x\]]
+¦ Greatest common divisor     ¦ `\gcd(a, b)`        ¦ `gcd(a, b)`  ¦ latexmath:[\gcd(a, b)]        ¦ asciimath:[gcd(a, b)]
+¦ Least common multiple       ¦ `\text{lcm}(a, b)`  ¦ `lcm(a, b)`  ¦ latexmath:[\text{lcm}(a, b)]  ¦ asciimath:[lcm(a, b)]
+|===
+
+=== Geometry and trigonometry
+
+.Geometry and trigonometry
+[cols="1d,1d,1d,1a,1a" {table_options}]
+|===
+h|             2+h| Type                  2+h| Rendered
+h| Description   h| TeX alt    h| AsciiMath h| LaTeX                h| AsciiMath
+
+| sine            | `\sin x`    | `sin x`    | latexmath:[\sin x]    | asciimath:[sin x]
+| cosine          | `\cos x`    | `cos x`    | latexmath:[\cos x]    | asciimath:[cos x]
+| tangent         | `\tan x`    | `tan x`    | latexmath:[\tan x]    | asciimath:[tan x]
+| cotangent       | `\cot x`    | `cot x`    | latexmath:[\cot x]    | asciimath:[cot x]
+| secant          | `\sec x`    | `sec x`    | latexmath:[\sec x]    | asciimath:[sec x]
+| cosecant        | `\csc x`    | `csc x`    | latexmath:[\csc x]    | asciimath:[csc x]
+| inverse sine    | `\arcsin x` | `arcsin x` | latexmath:[\arcsin x] | asciimath:[arcsin x]
+| inverse cosine  | `\arccos x` | `arccos x` | latexmath:[\arccos x] | asciimath:[arccos x]
+| inverse tangent | `\arctan x` | `arctan x` | latexmath:[\arctan x] | asciimath:[arctan x]
+|===
+
+=== Linear algebra
+
+.Linear algebra
+[cols="10d,10d,10d,6a,6a" format="csv" separator=";" {table_options}]
+,===
+Description;TeX alt;asciimath;See(LaTeX);See(AsciiMath)
+
+norm;+++\|\vec{x}\|+++;`norm(vecx)`;latexmath:[\|\vec{x}\|];asciimath:[norm(vecx)]
+;`\det A`;`det A`;latexmath:[\det A];asciimath:[det A]
+;`\dim A`;`dim A`;latexmath:[\dim A];asciimath:[dim A]
+,===
+
+=== Sets
+[cols="1d,1d,1d,1a,1a" {table_options}]
+|===
+h|      2+h| Type                 2+h| Rendered
+h| Description h| TeX alt h| AsciiMath h| LaTeX            h| AsciiMath
+
+| minimum  | `\min x,y` | `min x,y`  | latexmath:[\min x,y] | asciimath:[min x,y]
+| maximum  | `\max x,y` | `max x,y`  | latexmath:[\max x,y] | asciimath:[max x,y]
+| supremum | `\sup x`   | `"sup"\ x` | latexmath:[\sup x]   | asciimath:["sup"\ x]
+| infimum  | `\inf x`   | `"inf"\ x` | latexmath:[\inf x]   | asciimath:["inf"\ x]
+|===
+
+* https://proofwiki.org/wiki/Symbols:Number_Theory[Symbols:Number Theory - ProofWiki]
+
+=== Differential operators
+
+.differential operators
+[cols="10d,10d,6a,6a" format="csv" separator="," {table_options}]
+,===
+TeX alt,asciimath,See(LaTeX),See(AsciiMath)
+
+`\displaystyle \frac{dy}{dx}`,+++dy/dx+++,latexmath:[\displaystyle \frac{dy}{dx}],asciimath:[dy/dx]
+`\displaystyle \frac{d^2 y}{dx^2}`,+++(d^2 y)/(dx^2)+++,latexmath:[\displaystyle \frac{d^2 y}{dx^2}],asciimath:[(d^2 y)/(dx^2)]
++++f'(t)+++,+++f'(t)+++,latexmath:[f'(t)],asciimath:[f'(t)]
++++f^{\prime}(t)+++,+++f'(t)+++,latexmath:[f^{\prime}(t)],asciimath:[f'(t)]
++++f''(t)+++,+++f''(t)+++,latexmath:[f''(t)],asciimath:[f''(t)]
++++f^{\prime\prime}(t)+++,+++f"′′"(t)+++,latexmath:[f^{\prime\prime}(t)],asciimath:[f"′′"(t)]
++++f^{(n)}(t)+++,+++f^((n))(t)+++,latexmath:[f^{(n)}(t)],asciimath:[f^((n))(t)]
+`\dot{y}=\frac{dy}{dt}`,`dot(y)=dy/dt`,latexmath:[\dot{y}=\frac{dy}{dt}],asciimath:[dot(y)=dy/dt]
+`\ddot{y}=\frac{d^2 y}{dt^2}`,`ddot(y)=(d^2 y)/(dt^2)`,latexmath:[\ddot{y}=\frac{d^2 y}{dt^2}],asciimath:[ddot(y)=(d^2 y)/(dt^2)]
+`\dddot{y}=\frac{d^3 y}{dt^3}`,`overset(cdots)(y)=(d^3 y)/(dt^3)`,latexmath:[\dddot{y}=\frac{d^3 y}{dt^3}],asciimath:[overset(cdots)(y)=(d^3 y)/(dt^3)]
+`\ddddot{y}=\frac{d^4 y}{dt^4}`,+++overset(cdots*)(y)=(d^4 y)/(dt^4)+++,latexmath:[\ddddot{y}=\frac{d^4 y}{dt^4}],asciimath:[overset(cdots*)(y)=(d^4 y)/(dt^4)]
+`\nabla f`,`nabla f` or `grad f`,latexmath:[\nabla f],asciimath:[nabla f]
+`\Delta f`,`Delta f`,latexmath:[\Delta f],asciimath:[Delta f]
+`\partial u`,`delu`,latexmath:[\partial u],asciimath:[delu]
+,===
+// end::compare[]

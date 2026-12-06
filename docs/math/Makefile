@@ -17,6 +17,7 @@ $(DEST_SUBDIR)/stem_latexmath_differential_geometry.html \
 $(DEST_SUBDIR)/stem_latexmath_font_chars.html \
 $(DEST_SUBDIR)/stem_latexmath_font_symbols.html \
 $(DEST_SUBDIR)/stem_latexmath_spacing.html \
+$(DEST_SUBDIR)/stem_math_compare_functions.html \
 $(DEST_SUBDIR)/index.html
 
 SUB_TARGETS=
