@@ -18,6 +18,7 @@ ifndef::env-github[]
 :icons: font
 // End of AsciiDoc-specific content
 endif::[]
+:bl: pass:p[ +]
 
 :stem: latexmath
 
@@ -38,8 +39,8 @@ h| Description        h| TeX alt      h| AsciiMath    h| LaTeX                  
 
 | absolute value       | `{vbar}x{vbar}` or{bl} `\vert x \vert`
                                         | `abs(x)`     | latexmath:a[{vbar}x{vbar}] | asciimath:[abs(x)]
-| square root          | `\sqrt{x}`     | `sqrt(x)`    | latexmath:[\sqrt{x}]       | asciimath:[sqrt(x)]
-| {n}​th root           | `\sqrt[n]{x\}` | `root(n)(x)` | latexmath:[\sqrt[n\]{x}]   | asciimath:[root(n)(x)]
+| square root          | `\sqrt{x\}`     | `sqrt(x)`    | latexmath:[\sqrt{x}]       | asciimath:[sqrt(x)]
+| nth root           | `\sqrt[n]{x\}` | `root(n)(x)` | latexmath:[\sqrt[n\]{x}]   | asciimath:[root(n)(x)]
 | natural log          | `\ln x`        | `ln x`       | latexmath:[\ln x]          | asciimath:[ln x]
 | logarithms           | `\log x`       | `log x`      | latexmath:[\log x]         | asciimath:[log x]
 | logarithms           | `\log_{2\}x`   | `log_(2)x`   | latexmath:[\log_{2}x]      | asciimath:[log_(2)x]
