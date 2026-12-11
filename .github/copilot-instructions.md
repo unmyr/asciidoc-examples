@@ -4,8 +4,8 @@
 * Use `ci` for changes to CI/CD automation, including GitHub Actions workflows and their build, validation, packaging, or deployment steps.
 * For the GitHub Pages workflow, use the `pages` scope, e.g. `ci(pages): update site deployment`.
 * If changes are only under `.github/`, use `ci` when they modify CI/CD automation; use `chore` for other repository metadata, instructions, and configuration.
-* Use `docs` for changes to documentation content, including `*.adoc` files.
-* For files under the docs directory, specify the full folder path as the scope in the Conventional Commit message.  
-  Example: docs/books/algebra/index.adoc → docs(books/algebra)
+* Use `docs` for changes to documentation content, including `*.adoc` files. Scope is optional.
+  For files under `docs/`, use the relevant subfolder path relative to `docs/` as the scope when it helps identify the documentation category; omit the `docs/` prefix. For example, `docs/math/roots.adoc` → `docs(math): ...`, and `docs/books/algebra/index.adoc` → `docs(books/algebra): ...`.
+  For documentation files outside `docs/`, no scope convention is required.
 * To make changes to copilot instructions, set the type to "chore" and scope to "copilot-instructions".
 * Keep the subject focused on what changed. Use the commit body to explain why the change was made, especially when the purpose cannot be inferred from the staged diff alone.
