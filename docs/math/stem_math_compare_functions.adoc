@@ -18,7 +18,9 @@ ifndef::env-github[]
 :icons: font
 // End of AsciiDoc-specific content
 endif::[]
-:bl: pass:p[ +]
+:bl: pass:p[ +] 
+:RR: &#8477;
+:isin: ∈
 
 :stem: latexmath
 
@@ -59,17 +61,17 @@ h| Description        h| TeX alt      h| AsciiMath    h| LaTeX                  
 h¦                         2+h¦ Type                            2+h¦ Rendered
 h¦ Description               h¦ TeX alt            h¦ asciimath   h¦ LaTeX                        h¦ AsciiMath
 
-¦ {x} is a divisor (or factor) of {y} +
-  {x} divides {y}             ¦ `x \setminus y`     ¦ `x \\ y`     ¦ latexmath:[x \setminus y]     ¦ asciimath:[x \\ y]
-¦ {x} is a divisor of {y}     ¦ `x \mid y`          ¦ `x {vbar} y` ¦ latexmath:[x \mid y]          ¦ latexmath:a[x{vbar}y]
-¦ {x} is not a divisor of {y} ¦ `x \nmid y`        m¦ n/a          ¦ latexmath:[x \nmid y]         ¦
-¦ {x} is coprime to {y}       ¦ `x \perp y`         ¦ `x bot y`    ¦ latexmath:[x \perp y]         ¦ asciimath:[x bot y]
-¦ floor function of {x}       ¦ `\lfloor x \rfloor` ¦ `floor(x)`   ¦ latexmath:[\lfloor x \rfloor] ¦ asciimath:[floor(x)]
-¦ ceiling function of {x}     ¦ `\lceil x \rceil`   ¦ `ceil(x)`    ¦ latexmath:[\lceil x \rceil]   ¦ asciimath:[ceil(x)]
-¦ For {x}{isin}{RR}, the greatest integer less than or equal to {x}.
+¦ _x_ is a divisor (or factor) of _y_ +
+  _x_ divides _y_             ¦ `x \setminus y`     ¦ `x \\ y`     ¦ latexmath:[x \setminus y]     ¦ asciimath:[x \\ y]
+¦ _x_ is a divisor of _y_     ¦ `x \mid y`          ¦ `x {vbar} y` ¦ latexmath:[x \mid y]          ¦ latexmath:a[x{vbar}y]
+¦ _x_ is not a divisor of _y_ ¦ `x \nmid y`        m¦ n/a          ¦ latexmath:[x \nmid y]         ¦
+¦ _x_ is coprime to _y_       ¦ `x \perp y`         ¦ `x bot y`    ¦ latexmath:[x \perp y]         ¦ asciimath:[x bot y]
+¦ floor function of _x_       ¦ `\lfloor x \rfloor` ¦ `floor(x)`   ¦ latexmath:[\lfloor x \rfloor] ¦ asciimath:[floor(x)]
+¦ ceiling function of _x_     ¦ `\lceil x \rceil`   ¦ `ceil(x)`    ¦ latexmath:[\lceil x \rceil]   ¦ asciimath:[ceil(x)]
+¦ For _x_{isin}{RR}, the greatest integer less than or equal to _x_.
                               ¦ `\lbrack x \rbrack` ¦ `[x]`        ¦ latexmath:[\lbrack x \rbrack] ¦ asciimath:[[x\]]
 ¦ Greatest common divisor     ¦ `\gcd(a, b)`        ¦ `gcd(a, b)`  ¦ latexmath:[\gcd(a, b)]        ¦ asciimath:[gcd(a, b)]
-¦ Least common multiple       ¦ `\text{lcm}(a, b)`  ¦ `lcm(a, b)`  ¦ latexmath:[\text{lcm}(a, b)]  ¦ asciimath:[lcm(a, b)]
+¦ Least common multiple       ¦ `\operatorname{lcm}(a, b)`  ¦ `lcm(a, b)`  ¦ latexmath:[\operatorname{lcm}(a, b)]  ¦ asciimath:[lcm(a, b)]
 |===
 
 === Geometry and trigonometry
